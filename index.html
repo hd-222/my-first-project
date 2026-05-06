@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>何丹 - 个人求职简历</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f0f4f8 0%, #e8edf5 100%);
+            padding: 40px 20px;
+            color: #2d3748;
+        }
+
+        .resume-wrap {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+            overflow: hidden;
+        }
+
+        /* 头部横幅 */
+        .resume-header {
+            background: linear-gradient(135deg, #2b6cb0 0%, #3182ce 100%);
+            color: #fff;
+            text-align: center;
+            padding: 50px 20px;
+            position: relative;
+        }
+
+        .resume-header h1 {
+            font-size: 36px;
+            letter-spacing: 4px;
+            margin-bottom: 12px;
+        }
+
+        .resume-header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* 主体容器 */
+        .resume-main {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+        }
+
+        /* 左侧侧边栏 */
+        .resume-left {
+            background: #f7f9fc;
+            padding: 40px 25px;
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .left-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #2b6cb0;
+            margin: 30px 0 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .left-title:first-child {
+            margin-top: 0;
+        }
+
+        .left-item {
+            font-size: 15px;
+            line-height: 2;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .left-item i {
+            color: #3182ce;
+            width: 18px;
+        }
+
+        /* 技能标签 */
+        .skill-tag {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .skill-tag span {
+            background: #e6f0fb;
+            color: #2b6cb0;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        /* 右侧内容区 */
+        .resume-right {
+            padding: 40px 35px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: #2d3748;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3182ce;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title i {
+            color: #3182ce;
+        }
+
+        /* 教育背景 */
+        .edu-info {
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* 项目卡片 */
+        .project-card {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-left: 4px solid #3182ce;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            box-shadow: 0 5px 20px rgba(49, 130, 206, 0.15);
+            transform: translateY(-3px);
+        }
+
+        .project-card h4 {
+            font-size: 17px;
+            color: #2b6cb0;
+            margin-bottom: 8px;
+        }
+
+        .project-tech {
+            font-size: 14px;
+            color: #718096;
+            margin-bottom: 10px;
+        }
+
+        .project-card ul {
+            padding-left: 20px;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        /* 列表样式 */
+        .common-list li {
+            line-height: 1.8;
+            margin-bottom: 8px;
+            list-style: none;
+            position: relative;
+            padding-left: 18px;
+        }
+
+        .common-list li::before {
+            content: "•";
+            color: #3182ce;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        /* 自我评价 */
+        .self-eval {
+            line-height: 1.9;
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        /* 响应式适配手机 */
+        @media (max-width: 900px) {
+            .resume-main {
+                grid-template-columns: 1fr;
+            }
+            .resume-left {
+                border-right: none;
+                border-bottom: 1px solid #e2e8f0;
+            }
+            .resume-header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-wrap">
+        <!-- 头部 -->
+        <div class="resume-header">
+            <h1>何丹 个人简历</h1>
+            <p>求职意向：全栈开发工程师 | AI应用开发工程师 | 前端开发工程师</p>
+        </div>
+
+        <div class="resume-main">
+            <!-- 左侧栏 -->
+            <div class="resume-left">
+                <div class="left-title">
+                    <i class="fas fa-user"></i> 基本信息
+                </div>
+                <div class="left-item"><i class="fas fa-user-circle"></i> 姓名：何丹</div>
+                <div class="left-item"><i class="fas fa-venus"></i> 性别：女</div>
+                <div class="left-item"><i class="fas fa-calendar"></i> 年龄：18</div>
+                <div class="left-item"><i class="fas fa-phone"></i> 电话：138XXXX8888</div>
+                <div class="left-item"><i class="fas fa-envelope"></i> 邮箱：xxx@163.com</div>
+
+                <div class="left-title">
+                    <i class="fas fa-graduation-cap"></i> 教育信息
+                </div>
+                <div class="left-item"><i class="fas fa-school"></i> 大连东软信息学院</div>
+                <div class="left-item"><i class="fas fa-code"></i> 计算机科学与技术</div>
+                <div class="left-item"><i class="fas fa-clock"></i> 2021.09 - 2025.06</div>
+                <div class="left-item"><i class="fas fa-award"></i> GPA：3.6/4.0</div>
+
+                <div class="left-title">
+                    <i class="fas fa-cogs"></i> 技能标签
+                </div>
+                <div class="skill-tag">
+                    <span>Vue3</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>SpringBoot</span>
+                    <span>LangChain</span>
+                    <span>RAG知识库</span>
+                    <span>数据可视化</span>
+                    <span>OpenHarmony</span>
+                    <span>MySQL</span>
+                    <span>Redis</span>
+                </div>
+
+                <div class="left-title">
+                    <i class="fas fa-link"></i> 作品链接
+                </div>
+                <div class="left-item"><i class="fab fa-github"></i> GitHub：github.com/xxx</div>
+            </div>
+
+            <!-- 右侧内容 -->
+            <div class="resume-right">
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-book-open"></i> 教育背景
+                    </div>
+                    <div class="edu-info">
+                        <p><strong>大连东软信息学院 | 计算机科学与技术 | 本科</strong> &nbsp;&nbsp; 2021.09 - 2025.06</p>
+                        <p>核心课程：数据结构、Java/Python/C语言、数据库、计算机网络、OpenHarmony开发、互联网应用开发技术、高级网页设计、Web架构</p>
+                        <p>专业排名前15%，曾获校级二等奖学金、三等奖学金、优秀学生干部、创新创业先进个人等荣誉。</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-wrench"></i> 专业技能
+                    </div>
+                    <ul class="common-list">
+                        <li><strong>前端开发：</strong>HTML5/CSS3/JS/TS/ES6、Vue3、Pinia、ElementPlus、React、Uniapp、Nuxt、Electron；熟练ECharts、DataV、G6、D3.js、Three.js、SVG、Canvas各类数据可视化技术。</li>
+                        <li><strong>AI开发：</strong>熟练使用CodeBuddy、Trae、Claude Code；掌握LangChain、RAG知识库搭建与AI原型设计。</li>
+                        <li><strong>后端开发：</strong>Spring Boot、MyBatis-Plus、Koa2、Express、RESTful API接口开发。</li>
+                        <li><strong>数据库与工具：</strong>MySQL、Redis、Git、Docker、json-server Mock、项目部署与调试。</li>
+                        <li><strong>移动端：</strong>OpenHarmony鸿蒙ArkTS原生开发、Android基础开发。</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-briefcase"></i> 项目经历
+                    </div>
+
+                    <div class="project-card">
+                        <h4>智能知识库问答助手（AI + 全栈）2024.09-至今</h4>
+                        <div class="project-tech">技术栈：LangChain + Koa2 + MySQL + Redis + Vue3 + G6/Three.js</div>
+                        <ul>
+                            <li>基于LangChain搭建RAG知识库，实现文档上传、文本切片、向量检索与大模型智能问答。</li>
+                            <li>后端基于Koa2封装REST API，Redis缓存高频问答，优化接口响应速度。</li>
+                            <li>前端Vue3搭建对话界面，利用G6绘制知识图谱、Three.js实现3D节点关系可视化。</li>
+                            <li>使用json-server模拟接口，高效完成前后端并行开发与联调。</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>智慧校园数据大屏系统 2024.07-2024.10</h4>
+                        <div class="project-tech">技术栈：Spring Boot + MyBatis-Plus + MySQL + Redis + Vue3 + ECharts/DataV/G6/D3</div>
+                        <ul>
+                            <li>后端开发数据业务接口，Redis缓存校园热点数据，提升大屏渲染性能。</li>
+                            <li>整合ECharts、DataV、G6、D3多类可视化库，搭建一站式智慧校园数据大屏。</li>
+                            <li>独立完成数据库建模、接口设计与Mock数据源模拟，项目可直接落地展示。</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>京东电商网站仿制 + 微信小程序 2024.02-2024.04</h4>
+                        <div class="project-tech">技术栈：Vue3 + TS + Pinia + Uniapp + Nuxt + Canvas/SVG</div>
+                        <ul>
+                            <li>复刻京东PC端与移动端页面，Uniapp跨端开发微信小程序，实现业务代码复用。</li>
+                            <li>通过Canvas、SVG实现商品热度图表、动态进度条等可视化动画效果。</li>
+                            <li>自主搭建Mock服务，独立完成前端页面、交互与数据对接全流程。</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>OpenHarmony智能备忘录 2024.03-2024.06</h4>
+                        <div class="project-tech">技术栈：OpenHarmony + ArkTS + Canvas + DevEco Studio</div>
+                        <ul>
+                            <li>采用ArkTS声明式开发鸿蒙原生应用，实现备忘录增删改查、标签分类、定时提醒。</li>
+                            <li>集成Canvas手写涂鸦功能，支持笔记手绘标注，提升产品实用性。</li>
+                            <li>获评课程优秀设计，具备完整鸿蒙应用开发与图形绘制能力。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-users"></i> 实践与成果
+                    </div>
+                    <ul class="common-list">
+                        <li>担任班级学习委员，组织编程学习小组，助力班级专业课程通过率达98%。</li>
+                        <li>加入SOVO大学生创业中心，参与项目孵化，组织开展AI编程技术分享讲座。</li>
+                        <li>维护个人GitHub开源仓库，收录LangChain案例、Mock配置、可视化开发模板。</li>
+                        <li>持续跟进AI工程化、前端可视化前沿技术，坚持实战项目沉淀。</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-comment-dots"></i> 自我评价
+                    </div>
+                    <p class="self-eval">
+                        大连东软信息学院计算机科班出身，拥有扎实的全栈开发功底与浓厚的技术钻研热情。熟练掌握Vue、React、Uniapp等前端技术，擅长数据大屏与多维度数据可视化开发；精通LangChain与RAG知识库构建，能够独立完成AI应用落地；熟悉Spring Boot后端及数据库开发。学习能力强，对新技术接受速度快，善于问题排查与团队协作，目标成长为业务能力扎实、可独立落地项目的全栈+AI复合型开发工程师。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
